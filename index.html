@@ -49,7 +49,7 @@ a{color:inherit}
 .pt{position:absolute;bottom:115px;left:50%;transform:translateX(-50%);height:min(66%,540px);width:auto;max-width:none;z-index:1;pointer-events:none;filter:drop-shadow(0 0 60px #000a)}
 .l1{position:relative;z-index:0}
 .l2{position:relative;z-index:0}
-.name .l1,.name .l2{display:block;font-size:clamp(54px,12.5vw,190px);white-space:nowrap;will-change:transform}
+.name .l1,.name .l2{display:block;font-size:clamp(40px,10.5vw,160px);white-space:nowrap;will-change:transform}
 .name .l1{color:#e9e6e3;text-align:center}
 .name .l2{color:transparent;-webkit-text-stroke:2px #f3d6d6;text-align:center;opacity:.85;margin-top:clamp(40px,14vh,150px)}
 .name .l2 span{color:var(--red);-webkit-text-stroke:0}
@@ -312,6 +312,9 @@ const tick=()=>{const t=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jakarta'
 tick();setInterval(tick,1000);
 
 const l1=document.getElementById('l1'),l2=document.getElementById('l2');
+
+const fit=()=>{[l1,l2].forEach(e=>e.style.fontSize='');const w=l1.parentElement.clientWidth;const base=parseFloat(getComputedStyle(l1).fontSize);const r=Math.min(w/l1.scrollWidth,w/l2.scrollWidth,1);if(r<1){const f=Math.floor(base*r*0.97)+'px';l1.style.fontSize=f;l2.style.fontSize=f}};
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('resize',fit);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!still){addEventListener('scroll',()=>{const y=Math.min(scrollY,900);l1.style.transform=`translateX(${-y*.25}px)`;l2.style.transform=`translateX(${y*.25}px)`},{passive:true})}
 }
