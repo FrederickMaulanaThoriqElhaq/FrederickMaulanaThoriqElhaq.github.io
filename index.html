@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frederick Maulana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+/* VOICE confident developer showcase, night studio
+   IDEA a dark stage: giant wide name lit by a red spotlight, then a light paper panel slides over it
+   PICTURE the oversized name under a red glow; later the real POS screenshots as works
+   COLOUR near-black #0a0909, signal red #e1262f, paper #eeeeec, white
+   TYPE Archivo expanded 900 for display, Inter for text, JetBrains Mono for section labels
+   LAYOUT hero full screen with name across, about as rounded paper panel, works grid, credentials carousel, big closing line */
+:root{color-scheme:dark;--bg:#0a0909;--ink:#f4f2f0;--mute:#9b9692;--red:#e1262f;--paper:#eeeeec;--pink:#1a1213;--line:#2a2424}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:900;letter-spacing:-.02em;line-height:.95;margin:0;text-transform:uppercase}
+.lab{font:500 12px "JetBrains Mono",monospace;letter-spacing:.35em;color:var(--red);text-transform:uppercase}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;background:linear-gradient(#0a0909f2,#0a090900)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:16px max(5vw,16px)}
+.logo{font:900 20px Archivo,sans-serif;font-stretch:125%;text-decoration:none;letter-spacing:-.02em}
+.logo b{color:var(--red)}
+.links{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap}
+.links a{font:600 11px Inter,sans-serif;letter-spacing:.25em;text-transform:uppercase;text-decoration:none;color:#cfcac6;padding:8px 0}
+.links a:hover{color:#fff}
+.links .cbtn{border:1px solid #fff3;padding:10px 18px;color:#fff;letter-spacing:.15em}
+.links .cbtn:hover{background:var(--red);border-color:var(--red)}
+.rail{position:fixed;left:max(2vw,10px);top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;gap:18px}
+.rail a{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;color:#8a8480;text-decoration:none;font:700 12px Inter}
+.rail a:hover{color:#fff;background:#ffffff12}
+@media(max-width:760px){.links a:not(.cbtn){display:none}.rail{display:none}.pt{position:relative!important;left:auto!important;transform:none!important;height:auto!important;width:min(72%,280px)!important;margin-top:24px}.hero{min-height:auto!important;padding-bottom:110px!important}.sub{position:relative!important;bottom:auto!important;margin-top:18px}.l2{z-index:2!important}.name .l2{margin-top:6px!important}.name .l2{margin-top:clamp(120px,30vh,220px)}}
+.hero{position:relative;min-height:min(100svh,940px);display:grid;justify-items:center;overflow:hidden;padding:110px max(5vw,16px) 90px;background:radial-gradient(ellipse 55% 60% at 50% 55%,#6d0d12 0%,#2a0608 45%,var(--bg) 78%)}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff05 0 1px,transparent 1px 4px);pointer-events:none}
+.name{position:relative;width:100%;max-width:1240px;align-self:start;margin-top:clamp(20px,6vh,70px)}
+.pt{position:absolute;bottom:115px;left:50%;transform:translateX(-50%);height:min(66%,540px);width:auto;max-width:none;z-index:1;pointer-events:none;filter:drop-shadow(0 0 60px #000a)}
+.l1{position:relative;z-index:0}
+.l2{position:relative;z-index:0}
+.name .l1,.name .l2{display:block;font-size:clamp(54px,12.5vw,190px);white-space:nowrap;will-change:transform}
+.name .l1{color:#e9e6e3;text-align:center}
+.name .l2{color:transparent;-webkit-text-stroke:2px #f3d6d6;text-align:center;opacity:.85;margin-top:clamp(40px,14vh,150px)}
+.name .l2 span{color:var(--red);-webkit-text-stroke:0}
+.sub{position:absolute;left:0;right:0;bottom:70px;z-index:4;padding:0 16px;text-shadow:0 2px 12px #000;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;color:#d8d2ce;text-align:center}
+.sub span{font:600 12px Inter;letter-spacing:.3em;text-transform:uppercase}
+.sub i{width:6px;height:6px;border-radius:50%;background:var(--red);align-self:center}
+.scrollcue{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:4;font:500 11px "JetBrains Mono";letter-spacing:.3em;color:#8a8480;text-transform:uppercase}
+.scrollcue::after{content:"";display:block;width:1px;height:34px;margin:10px auto 0;background:linear-gradient(var(--red),transparent);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top">FRD<b>MLN</b></a>
+  <div class="links"><a href="#top">Home</a><a href="#about">About</a><a href="#works">Project</a><a href="#contact">Contact</a><a class="cbtn" href="https://wa.me/628999435812">Contact me</a></div>
+</div></nav>
+<div class="rail" aria-label="Contact shortcuts"><a href="mailto:fredericktokz@gmail.com" title="Email">@</a><a href="https://wa.me/628999435812" title="WhatsApp">WA</a><a href="https://github.com/FrederickMaulanaThoriqElhaq" title="GitHub"><i class="devicon-github-original" style="font-size:18px"></i></a></div>
+
+<header class="hero" id="top">
+  <img class="pt" src="portrait.webp" width="1117" height="1446" alt="Frederick Maulana in a maroon Telkom University blazer, full body, holding up his thesis and a graduation bouquet">
+  <h1 class="name" aria-label="Frederick Maulana"><span class="l1" id="l1">Frederick</span><span class="l2" id="l2">Maula<span>na</span></span></h1>
+  <div class="sub"><span>Full stack developer</span><i></i><span>Laravel · React · Inertia</span><i></i><span>Jember, ID</span></div>
+</header>
+
+<style>
+.about{position:relative;z-index:3;background:var(--paper);color:#111;border-radius:clamp(28px,5vw,64px) clamp(28px,5vw,64px) 0 0;margin-top:-60px;overflow:hidden}
+.about .ghost{position:absolute;right:-2vw;top:40px;font-size:clamp(90px,18vw,260px);color:#0000000a;pointer-events:none;white-space:nowrap}
+.ab{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px 70px}
+.ab h2{font-size:clamp(46px,7vw,96px);margin:18px 0 40px}
+.ab h2 em{display:block;font-style:normal;color:var(--red)}
+.facts{display:grid;gap:20px;border-top:1px solid #0000001a;padding-top:26px}
+.facts small{display:block;font:500 10px "JetBrains Mono";letter-spacing:.3em;color:#8d8884;text-transform:uppercase}
+.facts b{font:900 15px Archivo;font-stretch:115%;text-transform:uppercase;letter-spacing:.01em}
+.ab p{font-size:clamp(17px,1.6vw,20px);line-height:1.7;margin:0 0 30px;color:#222}
+.cv{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;background:#111;color:#fff;text-decoration:none;font:700 12px Inter;letter-spacing:.2em;text-transform:uppercase;margin-top:30px}
+.cv:hover{background:var(--red)}
+.skc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sk{background:#fff;border-radius:18px;padding:20px;box-shadow:0 1px 0 #0000000d}
+.sk.wide{grid-column:1/-1}
+.sk h3{font:700 11px Archivo;font-stretch:125%;letter-spacing:.2em;color:var(--red);margin-bottom:14px}
+.ic{display:flex;flex-wrap:wrap;gap:10px}
+.ic span{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#f3f2f0;font-size:14px;font-weight:500}
+.ic i{font-size:18px}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.skc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="disp ghost" aria-hidden="true">Frederick</div>
+  <div class="wrap ab">
+    <div>
+      <div class="lab">[ 01 . Profile ]</div>
+      <h2>About <em>me</em></h2>
+      <div class="facts">
+        <div><small>Full name</small><b>Frederick Maulana</b></div>
+        <div><small>Location</small><b>Jember, East Java</b></div>
+        <div><small>Specialization</small><b>Full stack developer</b></div>
+        <div><small>Status</small><b>Developer / General manager</b></div>
+      </div>
+      <a class="cv" href="#contact">Hire me ↓</a>
+    </div>
+    <div>
+      <p>I build web applications from front to back, with clean interfaces in React and Inertia.js and solid back ends in Laravel and MySQL. My main work is a POS and operations system I designed, shipped and still maintain for daily use. As a general manager leading a team of 25+, I've learned to turn real business problems into software people actually use.</p>
+      <div class="skc">
+        <div class="sk wide"><h3>Software engineering</h3><div class="ic"><span><i class="devicon-laravel-original colored"></i>Laravel</span><span><i class="devicon-php-plain colored"></i>PHP</span><span><i class="devicon-react-original colored"></i>React</span><span><i class="devicon-javascript-plain colored"></i>JavaScript</span><span><i class="devicon-mysql-original colored"></i>MySQL</span><span>Inertia.js</span><span><i class="devicon-html5-plain colored"></i>HTML</span><span><i class="devicon-css3-plain colored"></i>CSS</span><span>PWA</span><span><i class="devicon-react-original"></i>React Native</span></div></div>
+        <div class="sk"><h3>Tools &amp; design</h3><div class="ic"><span><i class="devicon-git-plain colored"></i>Git</span><span><i class="devicon-github-original"></i>GitHub</span><span><i class="devicon-figma-plain colored"></i>Figma</span><span>Roblox Studio · Luau</span></div></div>
+        <div class="sk"><h3>Soft skills</h3><div class="ic"><span>Team leadership</span><span>Operations</span><span>Training</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mq{position:relative;z-index:4;background:var(--bg);transform:rotate(-2deg);margin:-26px -2vw 0;padding:22px 0;border-block:1px solid var(--line);overflow:hidden}
+.mq .t{display:flex;width:max-content;gap:34px;animation:mq 26s linear infinite}
+.mq span{font:900 clamp(20px,2.6vw,32px) Archivo;font-stretch:125%;text-transform:uppercase;color:#d9d4d0;white-space:nowrap}
+.mq i{width:10px;height:10px;border-radius:50%;background:var(--red);align-self:center;flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="t" id="mq"></div></div>
+
+<style>
+.works{background:radial-gradient(ellipse 60% 40% at 15% 0%,#3a080b,transparent 70%),var(--bg)}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
+.sh h2{font-size:clamp(44px,7vw,96px);margin-top:14px}
+.sh h2 em{display:block;font-style:italic;color:var(--red)}
+.sh p{max-width:38ch;color:var(--mute);margin:0}
+.wg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.w{position:relative;grid-column:span 3;border-radius:18px;overflow:hidden;background:#151111;border:1px solid var(--line);display:flex;flex-direction:column}
+.w.big{grid-column:span 6}
+.w.third{grid-column:span 2}
+.w .im{position:relative;aspect-ratio:16/9;overflow:hidden;background:#1c1616}
+.w.big .im{aspect-ratio:21/9}
+.w .im img,.w .im svg{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .6s ease}
+.w:hover .im img,.w:hover .im svg{transform:scale(1.04)}
+.w .im::after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(transparent,#0a0909e6)}
+.w .cap{position:absolute;left:20px;right:20px;bottom:16px;z-index:2}
+.w .cap small{font:500 10px "JetBrains Mono";letter-spacing:.3em;color:#ff8f94;text-transform:uppercase}
+.w .cap h3{font-size:clamp(18px,2.2vw,28px);margin-top:6px;line-height:1.05}
+.w .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.w .body p{margin:0;color:#bdb7b3;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid #ffffff22;color:#e8e3df}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:860px){.w,.w.third{grid-column:span 6}.w.big .im{aspect-ratio:16/9}}
+</style>
+<section class="band works" id="works"><div class="wrap">
+  <div class="sh"><div><div class="lab">[ 02 . Selected ]</div><h2>Archived <em>works</em></h2></div><p>Real projects, from a system used every shift to an internship build for the local police.</p></div>
+  <div class="wg">
+    <article class="w big"><div class="im"><img src="cashier.jpg" alt="Cashier screen of the POS system" width="1900" height="926"><div class="cap"><small>Featured · Live in daily use</small><h3>POS &amp; operations system</h3></div></div>
+      <div class="body"><p>Built solo end to end: cashier, four inventory locations, production, purchasing, automatic cost of goods, shifts, refunds, membership and reports. Shipped as a PWA on the outlet's tablets.</p><div class="tags"><span>Laravel 12</span><span>React</span><span>Inertia.js</span><span>MySQL</span><span>PWA</span></div></div></article>
+    <article class="w"><div class="im"><img src="dashboard.jpg" alt="POS admin dashboard with revenue, profit and best sellers" width="1900" height="920"><div class="cap"><small>POS · Admin</small><h3>Owner dashboard</h3></div></div>
+      <div class="body"><p>Revenue trend, profit and margin from recipe-based costing, daily transactions and best-selling products in one view.</p><div class="tags"><span>React</span><span>Charts</span></div></div></article>
+    <article class="w"><div class="im"><img src="polres-login.jpg" alt="Login page of the Polres Jember report system" width="1280" height="720"><div class="cap"><small>Internship · 2024</small><h3>Polres Jember report system</h3></div></div>
+      <div class="body"><p>Residents report lost documents online; the service desk verifies users and moves each report from incoming to completed. From UML and wireframes to black-box testing.</p><div class="tags"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span></div></div></article>
+    <article class="w third"><div class="im"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Waiting room display: now serving A-011, next numbers listed">
+<rect width="400" height="260" fill="#0f766e"/>
+<rect x="18" y="18" width="364" height="224" rx="14" fill="#0b0b0b"/>
+<text x="38" y="48" fill="#99f6e4" font-size="12" font-weight="600">Now serving</text>
+<text x="38" y="120" fill="#fff" font-size="62" font-weight="700">A-011</text>
+<text x="38" y="150" fill="#ccfbf1" font-size="14">General clinic · Room 2</text>
+<rect x="38" y="172" width="190" height="8" rx="4" fill="#1f2937"/><rect x="38" y="172" width="120" height="8" rx="4" fill="#2dd4bf"/>
+<text x="38" y="206" fill="#9ca3af" font-size="11">Please have your number ready</text>
+<line x1="252" y1="34" x2="252" y2="226" stroke="#1f2937"/>
+<text x="270" y="48" fill="#99f6e4" font-size="12" font-weight="600">Next</text>
+<g font-size="15" font-weight="700" fill="#fff"><text x="270" y="84">A-012</text><text x="270" y="122">A-013</text><text x="270" y="160">B-004</text><text x="270" y="198">A-014</text></g>
+<g font-size="10" fill="#9ca3af"><text x="324" y="84">Room 2</text><text x="324" y="122">Room 1</text><text x="324" y="160">Dental</text><text x="324" y="198">Room 2</text></g>
+</svg><div class="cap"><small>Freelance · 2025</small><h3>Clinic queue</h3></div></div>
+      <div class="body"><p>UI for an online clinic queue, built in a three-person team.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div></div></article>
+    <article class="w third"><div class="im"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dark gothic obby level with floating stone platforms and a red moon">
+<defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0507"/><stop offset="1" stop-color="#5a0f16"/></linearGradient></defs>
+<rect width="400" height="260" fill="url(#gs)"/>
+<circle cx="318" cy="58" r="30" fill="#e0384a"/><circle cx="318" cy="58" r="42" fill="#e0384a" opacity=".15"/>
+<g fill="#2a0a0e"><path d="M0 200 L30 150 L40 165 L60 120 L80 170 L110 140 L130 200Z"/><path d="M250 210 L270 130 L280 140 L290 95 L300 140 L312 128 L330 210Z"/></g>
+<g><path d="M20 230 h90 v12 h-90z" fill="#3b1015"/><path d="M20 230 h90 l-6 -8 h-78z" fill="#6b1d25"/></g>
+<g><path d="M140 196 h60 v10 h-60z" fill="#3b1015"/><path d="M140 196 h60 l-5 -7 h-50z" fill="#7a222c"/></g>
+<g><path d="M226 162 h46 v9 h-46z" fill="#3b1015"/><path d="M226 162 h46 l-4 -6 h-38z" fill="#7a222c"/></g>
+<g><path d="M300 128 h56 v9 h-56z" fill="#3b1015"/><path d="M300 128 h56 l-4 -6 h-48z" fill="#7a222c"/></g>
+<g fill="#c4c4c4"><path d="M152 189 l5 -12 l5 12z"/><path d="M164 189 l5 -12 l5 12z"/><path d="M176 189 l5 -12 l5 12z"/></g>
+<rect x="340" y="94" width="3" height="28" fill="#ddd"/><path d="M343 94 h18 l-5 6 l5 6 h-18z" fill="#e0384a"/>
+<g transform="translate(70 222)"><g><rect x="-7" y="-34" width="14" height="13" rx="2" fill="#f5c89a"/><rect x="-9" y="-21" width="18" height="17" fill="#e0384a"/><rect x="-15" y="-21" width="6" height="15" fill="#f5c89a"/><rect x="9" y="-21" width="6" height="15" fill="#f5c89a"/><rect x="-9" y="-4" width="8" height="14" fill="#1f2937"/><rect x="1" y="-4" width="8" height="14" fill="#1f2937"/></g></g>
+<path d="M88 200 q40 -40 70 -14" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4" fill="none" opacity=".6"/>
+<rect x="14" y="14" width="96" height="24" rx="6" fill="#0008"/><text x="24" y="31" fill="#fff" font-size="12" font-weight="700">Stage 12 / 40</text>
+</svg><div class="cap"><small>Game · 2025–now</small><h3>Roblox obbies</h3></div></div>
+      <div class="body"><p>Themed obstacle maps with planned difficulty, custom loading screens and checkpoint kits.</p><div class="tags"><span>Roblox Studio</span><span>Luau</span></div></div></article>
+    <article class="w third"><div class="im"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Japanese sakura themed obby level with torii gate and pink platforms">
+<defs><linearGradient id="ss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd6e4"/><stop offset="1" stop-color="#fff3f7"/></linearGradient></defs>
+<rect width="400" height="260" fill="url(#ss)"/>
+<circle cx="84" cy="60" r="26" fill="#ff8fb1" opacity=".5"/>
+<path d="M0 200 Q100 150 200 190 T400 170 V260 H0Z" fill="#f9c3d4"/>
+<g transform="translate(296 70)"><rect x="-44" y="0" width="88" height="8" fill="#d62f3a"/><path d="M-52 -6 h104 l-6 6 h-92z" fill="#1f1f1f"/><rect x="-36" y="16" width="72" height="5" fill="#d62f3a"/><rect x="-32" y="8" width="7" height="100" fill="#d62f3a"/><rect x="25" y="8" width="7" height="100" fill="#d62f3a"/></g>
+<g transform="translate(40 190)"><path d="M0 0 h28 l-4 -10 h-20z" fill="#7a3b45"/><path d="M-6 -10 h40 l-8 -8 h-24z" fill="#3b2a2e"/><path d="M2 -18 h24 l-4 -8 h-16z" fill="#7a3b45"/><path d="M-2 -26 h32 l-7 -7 h-18z" fill="#3b2a2e"/></g>
+<g><path d="M30 226 h80 v10 h-80z" fill="#d97a96"/><path d="M30 226 h80 l-6 -7 h-68z" fill="#ffb3c9"/></g>
+<g><path d="M140 196 h52 v9 h-52z" fill="#d97a96"/><path d="M140 196 h52 l-5 -6 h-42z" fill="#ffb3c9"/></g>
+<g><path d="M216 172 h44 v9 h-44z" fill="#d97a96"/><path d="M216 172 h44 l-4 -6 h-36z" fill="#ffb3c9"/></g>
+<g><path d="M276 180 h64 v9 h-64z" fill="#d97a96"/><path d="M276 180 h64 l-5 -6 h-54z" fill="#ffb3c9"/></g>
+<g transform="translate(160 196)"><g><rect x="-7" y="-34" width="14" height="13" rx="2" fill="#f5c89a"/><rect x="-9" y="-21" width="18" height="17" fill="#2563eb"/><rect x="-15" y="-21" width="6" height="15" fill="#f5c89a"/><rect x="9" y="-21" width="6" height="15" fill="#f5c89a"/><rect x="-9" y="-4" width="8" height="14" fill="#1f2937"/><rect x="1" y="-4" width="8" height="14" fill="#1f2937"/></g></g>
+<g fill="#ff7aa2" opacity=".85"><ellipse cx="120" cy="80" rx="4" ry="2.5" transform="rotate(30 120 80)"/><ellipse cx="200" cy="120" rx="4" ry="2.5" transform="rotate(-20 200 120)"/><ellipse cx="250" cy="60" rx="4" ry="2.5"/><ellipse cx="360" cy="150" rx="4" ry="2.5" transform="rotate(45 360 150)"/><ellipse cx="60" cy="120" rx="4" ry="2.5"/><ellipse cx="170" cy="40" rx="4" ry="2.5" transform="rotate(60 170 40)"/></g>
+<rect x="14" y="14" width="96" height="24" rx="6" fill="#fff9" /><text x="24" y="31" fill="#7a1d3a" font-size="12" font-weight="700">Stage 7 / 30</text>
+</svg><div class="cap"><small>Game · In progress</small><h3>New obby kit</h3></div></div>
+      <div class="body"><p>A new obby built on a fully custom game kit instead of a template.</p><div class="tags"><span>Luau</span></div></div></article>
+  </div>
+  <p class="note">POS product images and profit figures, and the clinic and Roblox previews, are illustrations. Personal data in screenshots is removed.</p>
+</div></section>
+
+<style>
+.xp{background:var(--bg)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.job time{font:500 13px "JetBrains Mono";color:var(--red);white-space:nowrap;padding-top:6px}
+.job h3{font-size:clamp(18px,2vw,24px);line-height:1.1}
+.job .org{color:var(--mute);margin:6px 0 10px}
+.job ul{margin:0;padding-left:18px;display:grid;gap:4px;color:#cfc9c5}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band xp" id="experience"><div class="wrap">
+  <div class="sh"><div><div class="lab">[ 03 . Journey ]</div><h2>Experi<em>ence</em></h2></div><p>Building software and running the operation it serves.</p></div>
+  <div id="jobs"></div>
+</div></section>
+
+<style>
+.cred{background:radial-gradient(ellipse 50% 50% at 50% 60%,#2a0709,transparent 75%),var(--bg);overflow:hidden}
+.car{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0 30px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.cc{flex:0 0 min(360px,82vw);scroll-snap-align:center;background:#151111;border:1px solid var(--line);border-radius:18px;padding:18px;transition:transform .4s}
+.cert{aspect-ratio:1.414;background:#fbfaf7;color:#1b1b1b;border-radius:6px;padding:16px 18px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.cert::before{content:"";position:absolute;inset:6px;border:1.5px solid #c9a24a;border-radius:3px}
+.cert::after{content:"";position:absolute;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#e1262f 0 38%,#b21b23 39% 60%,#e1262f 61%)}
+.cert small{font:600 9px Inter;letter-spacing:.25em;color:#9a7a2a;text-transform:uppercase}
+.cert b{font:900 13px Archivo;font-stretch:110%;text-transform:uppercase;margin-top:8px;line-height:1.2}
+.cert span{font-size:11px;color:#555;margin-top:auto;max-width:70%}
+.cc h3{font-size:15px;margin-top:16px;line-height:1.2}
+.cc p{margin:6px 0 0;color:var(--mute);font-size:14px}
+.cn{display:flex;gap:10px;justify-content:center}
+.cn button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffff2a;background:transparent;color:#fff;font-size:18px;cursor:pointer}
+.cn button:hover{background:var(--red);border-color:var(--red)}
+.cn button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+</style>
+<section class="band cred" id="credentials"><div class="wrap">
+  <div class="sh"><div><div class="lab">[ 04 . Proof ]</div><h2>Licenses &amp; <em>credentials</em></h2></div><p>Education, organisation roles and committee work.</p></div>
+  <div class="car" id="car" tabindex="0" aria-label="Credentials"></div>
+  <div class="cn"><button id="pv" aria-label="Previous">←</button><button id="nx" aria-label="Next">→</button></div>
+</div></section>
+
+<style>
+.end{background:var(--bg);padding-bottom:30px}
+.end h2{font-size:clamp(48px,9.5vw,150px)}
+.end h2 em{display:block;font-style:normal;color:var(--red)}
+.eg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:60px;padding-top:30px;border-top:1px solid var(--line)}
+.eg small{display:block;font:500 10px "JetBrains Mono";letter-spacing:.3em;color:var(--mute);text-transform:uppercase;margin-bottom:12px}
+.eg a{display:block;overflow-wrap:anywhere;text-decoration:none;padding:4px 0;font-weight:500}
+.eg a:hover{color:var(--red)}
+.clock{font:900 clamp(32px,4vw,52px) Archivo;font-stretch:110%;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clock em{font:600 12px Inter;font-style:normal;color:var(--red);margin-left:8px;letter-spacing:.1em}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:60px;font-size:13px;color:var(--mute)}
+.top{width:52px;height:52px;border-radius:50%;background:var(--red);display:grid;place-items:center;text-decoration:none;font-size:20px}
+@media(max-width:760px){.eg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band end" id="contact"><div class="wrap">
+  <div class="lab">[ 05 . Contact ]</div>
+  <h2 style="margin-top:16px">Let's create <em>something great.</em></h2>
+  <div class="eg">
+    <div><small>Contact</small><a href="mailto:fredericktokz@gmail.com">fredericktokz@gmail.com</a><a href="https://wa.me/628999435812">WhatsApp · 0899-9435-812</a><a href="https://github.com/FrederickMaulanaThoriqElhaq">GitHub · FrederickMaulanaThoriqElhaq</a></div>
+    <div><small>Based in</small><p style="margin:0">Jember, East Java, Indonesia<br>Open to full stack roles, on-site or remote</p></div>
+    <div><small>Local time</small><div class="clock" id="clock">--:--:--<em>WIB</em></div></div>
+  </div>
+  <div class="ft"><span>© 2026 Frederick Maulana. Designed &amp; built by me.</span><a class="top" href="#top" aria-label="Back to top">↑</a></div>
+</div></section>
+
+<script>
+{
+const words=["Scalable system","Clean code","Laravel","React","Business-minded","Shipped & used daily"];
+const row=words.map(w=>`<span>${w}</span><i></i>`).join('');
+document.getElementById('mq').innerHTML=row+row+row+row;
+
+const jobs=[
+ ["01/2026 – Now","General Manager","Specialty coffee business",["Oversee daily operations and staffing for 25–29 people across barista, cashier, server, baking and kitchen","Wrote training materials and professional ethics modules","Designed weekly shift scheduling and ran staffing gap analysis"]],
+ ["12/2025 – Now","Roblox Game Developer","Independent",["Built themed obby maps with planned difficulty progression","Customized loading screens and checkpoint kits with Roblox Studio and Luau"]],
+ ["03 – 05/2026","Full Stack Developer","Specialty coffee business",["Built the POS and operations system with Laravel 12, React, Inertia.js and MySQL","Multi-role access, four-location inventory and automated cost calculation","Shipped as a PWA for the outlet's tablets"]],
+ ["08/2025","Freelance Web Developer","Clinic online queue",["Designed and developed the UI in a three-person team"]],
+ ["11/2023 – 02/2025","Business Development Team","Student coffee business",["Developed a cashier system with Laravel","Handled customer satisfaction, points and marketing"]],
+ ["07 – 10/2024","Full Stack Developer Intern","Polres Jember",["Built a web-based lost document report application with Laravel","UML diagrams, wireframes, interface design and black-box testing"]],
+ ["07 – 11/2020","Front End Developer (Industrial practice)","PT Fibernet Kemayoran",["Designed and implemented a company profile website"]]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([d,r,o,b])=>`<div class="job"><time>${d}</time><div><h3>${r}</h3><p class="org">${o}</p><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+
+const creds=[
+ ["Bachelor degree","S.Kom · Information Systems","Telkom University Surabaya","2021 – 2025"],
+ ["Organisation","Head of Student Resource Development","HMSI Telkom University Surabaya","2024 – 2025"],
+ ["Committee","Steering Committee, HMSI handover","HMSI Telkom University Surabaya","2025"],
+ ["Committee","Instructor Committee, Anagata Amerta Festival","HMSI Telkom University Surabaya","2024"],
+ ["Committee","Discipline Commission, P2SI cadre training","HMSI Telkom University Surabaya","2024"],
+ ["Vocational","Software Engineering","SMK Telkom Malang","2018 – 2021"]
+];
+const car=document.getElementById('car');
+car.innerHTML=creds.map(([k,t,o,y])=>`<div class="cc"><div class="cert"><small>Certificate · ${k}</small><b>${t}</b><span>Frederick Maulana<br>${o}</span></div><h3>${t}</h3><p>${o} · ${y}</p></div>`).join('');
+const step=d=>{const c=car.querySelector('.cc');car.scrollBy({left:d*(c.offsetWidth+22),behavior:'smooth'})};
+document.getElementById('pv').onclick=()=>step(-1);
+document.getElementById('nx').onclick=()=>step(1);
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const ck=document.getElementById('clock');
+const tick=()=>{const t=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date());ck.firstChild.textContent=t};
+tick();setInterval(tick,1000);
+
+const l1=document.getElementById('l1'),l2=document.getElementById('l2');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!still){addEventListener('scroll',()=>{const y=Math.min(scrollY,900);l1.style.transform=`translateX(${-y*.25}px)`;l2.style.transform=`translateX(${y*.25}px)`},{passive:true})}
+}
+</script>
+</body>
+</html>
